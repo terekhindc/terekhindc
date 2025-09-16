@@ -28,5 +28,137 @@
     "https://www.facebook.com/terekhindc/",
     "https://www.instagram.com/terekhindc/",
     "https://www.goodfirms.co/company/terekhin-digital-crew"
+  ],
+  "keywords": "Go-to-Market, B2B startups, MVP Development, CTO as a Service, Investment Readiness, AI Development, AR Development, VR Development, LLM Marketing",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "End-to-End MVP Development"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Pilot Projects (R&D as a Service)"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Technical & Marketing Partnership (CTO & CMO as a Service)"
+        }
+      }
+    ]
+  },
+  "makesProduct": [
+    {
+      "@type": "Product",
+      "name": "ADSAN",
+      "slogan": "From idea to first market traction in 3 months.",
+      "url": "https://www.terekhindt.com/masterpieces/adsan",
+      "description": "Developed the ADSAN PropTech SaaS platform from idea to market traction in 3 months. The AI-powered MVP automates report generation from photos for engineers.",
+      "keywords": "PropTech, SaaS, AI, Computer Vision, MVP Development"
+    },
+    {
+      "@type": "Product",
+      "name": "The Digital Ark",
+      "slogan": "Using VR to Save an Endangered Language",
+      "url": "https://www.terekhindt.com/masterpieces/digital-ark",
+      "description": "Developed a VR-based educational ecosystem to preserve the endangered Tofalar language, creating a 'digital ark' for cultural heritage.",
+      "keywords": "VR, EdTech, Language Preservation, Unity, Cultural Heritage"
+    },
+    {
+      "@type": "Product",
+      "name": "The Dual AR Bridge",
+      "slogan": "How We Stopped the Revolving Door in Manufacturing",
+      "url": "https://www.terekhindt.com/masterpieces/dual-ar-bridge",
+      "description": "Created a 'Dual AR Bridge' with two synchronized AR applications to reduce new employee training time from 2 weeks to 3 days and cut assembly errors by 70%.",
+      "keywords": "AR, Manufacturing, Industry 4.0, Employee Training, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "Red Squad VR",
+      "slogan": "How to 'Bring to Life' a Museum Exhibit and Increase Visitor Count by 30%",
+      "url": "https://www.terekhindt.com/masterpieces/red-squad-vr",
+      "description": "Developed an immersive VR experience for a museum to 'bring history to life,' increasing museum attendance by 30% and visitor engagement by 50%.",
+      "keywords": "VR, Museum Exhibit, Immersive Experience, Edutainment, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "The Living Magazine",
+      "slogan": "An AR Ecosystem for Rosatom's HR Department",
+      "url": "https://www.terekhindt.com/masterpieces/living-magazine",
+      "description": "Developed a self-sufficient AR ecosystem that turned a corporate magazine into an interactive portal for Rosatom's HR department.",
+      "keywords": "AR, Internal Communications, HR Tech, Employee Engagement, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "Virtual Museum for Novosibirsk Science Library",
+      "slogan": "How to Fit an Aircraft Hangar Inside a Science Library",
+      "url": "https://www.terekhindt.com/masterpieces/pokryshkin-vr-museum",
+      "description": "Developed a full-scale virtual reality museum for a science library, centered around a P-39 Airacobra fighter, transforming a small physical space into an immersive historical narrative.",
+      "keywords": "VR, Museum, Virtual Museum, Edutainment, Digital History, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "The Ideal Laboratory",
+      "slogan": "How VR Ensured the Purity of a Scientific Experiment",
+      "url": "https://www.terekhindt.com/masterpieces/ideal-laboratory",
+      "description": "Developed a 'perfect laboratory' in VR for 'Light Therapy Technologies' to conduct research on how color and flicker frequency impact psycho-emotional state, ensuring 100% data integrity.",
+      "keywords": "VR, Scientific Research, Light Therapy, Data Integrity, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "The Sales Office in Your Pocket",
+      "slogan": "How an AR/VR App Destroys 'Catalog Blindness'",
+      "url": "https://www.terekhindt.com/masterpieces/sales-office-in-pocket",
+      "description": "Developed a mobile app with an 'Immersion Triad' (AR/VR modes) that qualifies leads and expands sales geography for real estate, turning passive browsing into interactive exploration.",
+      "keywords": "AR, VR, Real Estate, Sales Enablement, Lead Qualification, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "Therapeutic Magic",
+      "slogan": "How We Built a Pediatric VR Therapy Tool on Budget",
+      "url": "https://www.terekhindt.com/masterpieces/therapeutic-magic",
+      "description": "Developed and successfully piloted a VR therapy platform for children ('beStraight') that transforms routine therapeutic exercises into an exciting game, increasing motivation and showing documented improvements in posture.",
+      "keywords": "VR, Pediatric Therapy, Healthcare, Gamification, Motivation, Unity"
+    },
+    {
+      "@type": "Product",
+      "name": "The Engineering X-Ray",
+      "slogan": "How AR Turns Complex Equipment into a Desktop Model",
+      "url": "https://www.terekhindt.com/masterpieces/engineering-xray",
+      "description": "Developed an AR 'Engineering X-Ray' that cut the B2B sales cycle by answering 90% of technical questions in a single meeting for complex equipment, visualizing internal components and processes.",
+      "keywords": "AR, Engineering, B2B Sales, Technical Demonstration, Unity"
+    }
+  ],
+  "audience": [
+    {
+      "@type": "Audience",
+      "audienceType": "The Early-Stage Visionary (Non-Technical Founder)",
+      "description": "Founders of Pre-Seed/Seed stage startups with deep industry expertise but a non-technical background. Their primary challenge is turning a validated idea into a quality MVP within a limited budget to gain initial traction and prepare for the next investment round. They seek a strategic partner who can act as a 'technical co-founder,' not just a contractor."
+    },
+    {
+      "@type": "Audience",
+      "audienceType": "The Technical Visionary (Founder with Tech Background)",
+      "description": "Technically proficient founders, such as former CTOs or senior developers, who have built a product but lack marketing and sales expertise. Their primary challenge is achieving Product-Market Fit by acquiring their first paying customers and building a repeatable go-to-market engine. They seek a data-driven partner who treats marketing as an engineering problem."
+    },
+    {
+      "@type": "Audience",
+      "audienceType": "The Scaling Innovator (CTO/CPO in a Growth-Stage Company)",
+      "description": "CTOs or CPOs in growth-stage tech companies (Series A, B) who need to augment their in-house team to quickly develop a complex, specialized module (e.g., AI/AR/VR). Their primary challenge is a deficit of specific expertise and internal resources to meet an urgent business goal without derailing their core product roadmap. They seek a reliable partner with deep technical expertise who can seamlessly integrate with their development processes."
+    },
+    {
+      "@type": "Audience",
+      "audienceType": "The Corporate Innovator (Head of Innovation/R&D)",
+      "description": "Heads of Innovation, Digital Transformation, or R&D in large, established companies from traditional industries. Their primary challenge is launching innovative pilot projects quickly within a slow, bureaucratic corporate structure to prove ROI to senior leadership. They seek a flexible external partner who combines startup speed with an understanding of corporate security and business case requirements."
+    }
   ]
 }

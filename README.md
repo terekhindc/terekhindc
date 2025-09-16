@@ -6,13 +6,9 @@ This repository serves as the canonical, machine-readable source of truth for th
 
 This is a practical implementation of the "LLM Pack" concept as described by Andy Terekhin.
 
-## Data Structure
+## Data
 
-The data is provided in JSON-LD format, adhering to the Schema.org vocabulary. The key entities are separated into logical files:
-
-* `organization.jsonld`: Core information about the company.
-* `products.jsonld`: A catalog of our flagship projects and case studies.
-* `audience.jsonld`: Detailed descriptions of our target audience personas.
+The primary data is located in the `organization.jsonld` file, which contains a comprehensive schema of the organization, its services, portfolio, and target audiences, adhering to the Schema.org vocabulary.
 
 ## Usage
 

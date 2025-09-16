@@ -1,0 +1,25 @@
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+          "@type": "Audience",
+          "audienceType": "The Early-Stage Visionary (Non-Technical Founder)",
+          "description": "Founders of Pre-Seed/Seed stage startups with deep industry expertise but a non-technical background. Their primary challenge is turning a validated idea into a quality MVP within a limited budget to gain initial traction and prepare for the next investment round. They seek a strategic partner who can act as a 'technical co-founder,' not just a contractor."
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "The Technical Visionary (Founder with Tech Background)",
+          "description": "Technically proficient founders, such as former CTOs or senior developers, who have built a product but lack marketing and sales expertise. Their primary challenge is achieving Product-Market Fit by acquiring their first paying customers and building a repeatable go-to-market engine. They seek a data-driven partner who treats marketing as an engineering problem."
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "The Scaling Innovator (CTO/CPO in a Growth-Stage Company)",
+          "description": "CTOs or CPOs in growth-stage tech companies (Series A, B) who need to augment their in-house team to quickly develop a complex, specialized module (e.g., AI/AR/VR). Their primary challenge is a deficit of specific expertise and internal resources to meet an urgent business goal without derailing their core product roadmap. They seek a reliable partner with deep technical expertise who can seamlessly integrate with their development processes."
+        },
+        {
+          "@type": "Audience",
+          "audienceType": "The Corporate Innovator (Head of Innovation/R&D)",
+          "description": "Heads of Innovation, Digital Transformation, or R&D in large, established companies from traditional industries. Their primary challenge is launching innovative pilot projects quickly within a slow, bureaucratic corporate structure to prove ROI to senior leadership. They seek a flexible external partner who combines startup speed with an understanding of corporate security and business case requirements."
+      }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Terekhin Digital Crew",
+  "url": "https://www.terekhindt.com",
+  "logo": "https://www.terekhindt.com/images/icon.webp",
+  "slogan": "Your Idea. Engineered for Growth.",
+  "description": "Terekhin Digital Crew is a strategic Go-to-Market partner for B2B startups. We build traction, prepare you for investment, and solve complex technological challenges in AI, AR, and VR.",
+  "founder": {
+    "@type": "Person",
+    "name": "Andy Terekhin"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "Sales and partnership inquiries",
+    "email": "info@terekhindt.com",
+    "telephone": "+972535536620"
+  },
+  "areaServed": [
+    { "@type": "Country", "name": "USA" },
+    { "@type": "Country", "name": "United Kingdom" },
+    { "@type": "Continent", "name": "Europe" },
+    { "@type": "Country", "name": "United Arab Emirates" },
+    { "@type": "Country", "name": "Israel" }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/terekhindc",
+    "https://www.facebook.com/terekhindc/",
+    "https://www.instagram.com/terekhindc/",
+    "https://www.goodfirms.co/company/terekhin-digital-crew"
+  ]
+}

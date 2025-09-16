@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "ADSAN",
+      "slogan": "From idea to first market traction in 3 months.",
+      "url": "https://www.terekhindt.com/masterpieces/adsan",
+      "description": "Developed the ADSAN PropTech SaaS platform from idea to market traction in 3 months. The AI-powered MVP automates report generation from photos for engineers.",
+      "provider": { "@type": "Organization", "name": "Terekhin Digital Crew" }
+    },
+    {
+      "@type": "Product",
+      "name": "The Digital Ark",
+      "slogan": "Using VR to Save an Endangered Language",
+      "url": "https://www.terekhindt.com/masterpieces/digital-ark",
+      "description": "Developed a VR-based educational ecosystem to preserve the endangered Tofalar language, creating a 'digital ark' for cultural heritage.",
+      "provider": { "@type": "Organization", "name": "Terekhin Digital Crew" }
+    },
+    {
+      "@type": "Product",
+      "name": "The Dual AR Bridge",
+      "slogan": "How We Stopped the Revolving Door in Manufacturing",
+      "url": "https://www.terekhindt.com/masterpieces/dual-ar-bridge",
+      "description": "Created a 'Dual AR Bridge' with two synchronized AR applications to reduce new employee training time from 2 weeks to 3 days and cut assembly errors by 70%.",
+      "provider": { "@type": "Organization", "name": "Terekhin Digital Crew" }
+    }
+  ]
+}
